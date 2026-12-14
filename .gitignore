@@ -1,0 +1,25 @@
+# Publish only reviewed source, tests and documentation.
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/CONTRIBUTING.md
+!/.github/workflows/ci.yml
+!/src/*.cs
+!/src/*.csproj
+!/tests/*.cs
+!/tests/*.csproj
+
+**/bin/
+**/obj/
+**/build/
+**/.venv/
+**/__pycache__/
+**/third_party/
+**/reference/
+**/receipts/
+**/logs/
+**/captures/
+**/.env*
